@@ -1,0 +1,54 @@
+# ─── Web Framework ──────────────────────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+
+# ─── Database ───────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+alembic==1.14.0
+
+# ─── Authentication & Security ──────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+bcrypt==4.0.1
+cryptography==43.0.3
+
+# ─── Validation & Serialization ─────────────────────────────────────────────────
+pydantic==2.10.3
+pydantic-settings==2.6.1
+email-validator==2.2.0
+
+# ─── HTTP Client (for AI provider calls) ────────────────────────────────────────
+httpx==0.28.1
+aiohttp==3.11.10
+
+# ─── AI Providers (free-tier compatible, all optional) ──────────────────────────
+anthropic==0.40.0
+openai==1.57.4
+google-generativeai==0.8.3
+groq==0.13.0
+
+# ─── Rate Limiting ──────────────────────────────────────────────────────────────
+slowapi==0.1.9
+
+# ─── Logging ────────────────────────────────────────────────────────────────────
+loguru==0.7.3
+
+# ─── Utilities ──────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+python-slugify==8.0.4
+pillow==11.0.0
+python-magic==0.4.27
+itsdangerous==2.2.0
+pendulum==3.0.0
+
+# ─── Testing ────────────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx==0.28.1
+pytest-cov==6.0.0
+
+# ─── Dev ────────────────────────────────────────────────────────────────────────
+black==24.10.0
+isort==5.13.2
+mypy==1.13.0
